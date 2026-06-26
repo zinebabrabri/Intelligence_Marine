@@ -1,0 +1,4152 @@
+[
+  {
+    "prediction_id": "3043cab4-3e0c-490e-9298-ad2c1a4ae13e",
+    "risk": "Élevé",
+    "confidence": 0.9722797311143448,
+    "probabilities": {
+      "Faible": 0.0016230430735381233,
+      "Modéré": 0.02609722581211734,
+      "Élevé": 0.9722797311143448
+    },
+    "proba_Faible": 0.0016230430735381233,
+    "proba_Modere": 0.02609722581211734,
+    "proba_Eleve": 0.9722797311143448,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 6,
+    "scientificName": "Dugastella marocana",
+    "class_field": "Malacostraca",
+    "year": 2008,
+    "latitude": 33.32,
+    "longitude": -8.34,
+    "timestamp": "2026-06-21T22:26:11.927097+00:00",
+    "input_features": {
+      "ph": 8.06,
+      "o2": 232.08,
+      "nitrate": 0.058,
+      "temp_anomaly": 4.31,
+      "thermal_oxygen_stress": 0.5,
+      "std_temp": 0.44,
+      "temporal_span": 47,
+      "decimalLatitude": 33.32,
+      "decimalLongitude": -8.34
+    }
+  },
+  {
+    "prediction_id": "843639b4-2b78-436d-b282-a50b2fc569b6",
+    "risk": "Élevé",
+    "confidence": 0.6265141475586428,
+    "probabilities": {
+      "Faible": 0.05761070904847139,
+      "Modéré": 0.3158751433928858,
+      "Élevé": 0.6265141475586428
+    },
+    "proba_Faible": 0.05761070904847139,
+    "proba_Modere": 0.3158751433928858,
+    "proba_Eleve": 0.6265141475586428,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Eucopia sculpticauda",
+    "class_field": "Malacostraca",
+    "year": 2008,
+    "latitude": 24.5,
+    "longitude": -17.02,
+    "timestamp": "2026-06-21T22:26:12.116895+00:00",
+    "input_features": {
+      "ph": 8.04,
+      "o2": 224.19,
+      "nitrate": 0.182,
+      "temp_anomaly": -12.39,
+      "thermal_oxygen_stress": 0.11,
+      "std_temp": 0.0,
+      "temporal_span": 0,
+      "decimalLatitude": 24.5,
+      "decimalLongitude": -17.02
+    }
+  },
+  {
+    "prediction_id": "a579edfc-9bc0-4093-a988-9998862bc996",
+    "risk": "Élevé",
+    "confidence": 0.9333419860610449,
+    "probabilities": {
+      "Faible": 0.006759772959547637,
+      "Modéré": 0.05989824097940745,
+      "Élevé": 0.9333419860610449
+    },
+    "proba_Faible": 0.006759772959547637,
+    "proba_Modere": 0.05989824097940745,
+    "proba_Eleve": 0.9333419860610449,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 62,
+    "scientificName": "Alpheus glaber",
+    "class_field": "Malacostraca",
+    "year": 2011,
+    "latitude": 30.145127,
+    "longitude": -9.84375,
+    "timestamp": "2026-06-21T22:29:20.488489+00:00",
+    "input_features": {
+      "ph": 7.0,
+      "o2": 8.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 0.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 30.145127,
+      "decimalLongitude": -9.84375
+    }
+  },
+  {
+    "prediction_id": "d0f51a05-a0f1-44a6-bb1b-d55ac3d8e159",
+    "risk": "Élevé",
+    "confidence": 0.9252053607250283,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.07061551147671442,
+      "Élevé": 0.9252053607250283
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.07061551147671442,
+    "proba_Eleve": 0.9252053607250283,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Paguridium minimum",
+    "class_field": "Malacostraca",
+    "year": 2011,
+    "latitude": 29.382175,
+    "longitude": -12.65625,
+    "timestamp": "2026-06-22T18:57:01.090848+00:00",
+    "input_features": {
+      "ph": 7.0,
+      "o2": 8.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.382175,
+      "decimalLongitude": -12.65625
+    }
+  },
+  {
+    "prediction_id": "f5867e00-a69b-4a92-9bad-957819a6a147",
+    "risk": "Élevé",
+    "confidence": 0.9492424044175415,
+    "probabilities": {
+      "Faible": 0.003371912138100478,
+      "Modéré": 0.047385683444357965,
+      "Élevé": 0.9492424044175415
+    },
+    "proba_Faible": 0.003371912138100478,
+    "proba_Modere": 0.047385683444357965,
+    "proba_Eleve": 0.9492424044175415,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Paraechinus aethiopicus",
+    "class_field": "Mammalia",
+    "year": 2013,
+    "latitude": 30.0,
+    "longitude": 100.0,
+    "timestamp": "2026-06-22T18:58:19.471183+00:00",
+    "input_features": {
+      "ph": 7.0,
+      "o2": 8.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 30.0,
+      "decimalLongitude": 100.0
+    }
+  },
+  {
+    "prediction_id": "f743aa11-ab78-4225-ad51-9e7673b4b473",
+    "risk": "Élevé",
+    "confidence": 0.9199339750507021,
+    "probabilities": {
+      "Faible": 0.0029027299649734667,
+      "Modéré": 0.07716329498432474,
+      "Élevé": 0.9199339750507021
+    },
+    "proba_Faible": 0.0029027299649734667,
+    "proba_Modere": 0.07716329498432474,
+    "proba_Eleve": 0.9199339750507021,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Alopias superciliosus",
+    "class_field": "Elasmobranchii",
+    "year": 2023,
+    "latitude": 31.409912,
+    "longitude": -11.293945,
+    "timestamp": "2026-06-22T21:15:21.322321+00:00",
+    "species_list": [
+      {
+        "scientificName": "Alopias superciliosus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Bathymodiolus marisindicus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Echinothuriidae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Aspidodiadematidae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Echinocyamus van",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Plesiodiadema antillarum",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Prionace glauca",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Glyphocrangon longirostris",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Spatangoida",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Cidaridae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Actinoscyphia aurelia",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Costaclis mizon",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cidaris Leske,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Aspidodiadema A.Agassiz,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Galeus murinus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Apristurus Garman,",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Pasiphaea Savigny,",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Echinoidea",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Stephanocyathus nobilis",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 200.0,
+      "nitrate": 0.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 31.409912,
+      "decimalLongitude": -11.293945
+    }
+  },
+  {
+    "prediction_id": "83fb1c32-6e76-47f6-9661-d2c62fbf6277",
+    "risk": "Élevé",
+    "confidence": 0.9154892277867113,
+    "probabilities": {
+      "Faible": 0.006226519547319708,
+      "Modéré": 0.07828425266596924,
+      "Élevé": 0.9154892277867113
+    },
+    "proba_Faible": 0.006226519547319708,
+    "proba_Modere": 0.07828425266596924,
+    "proba_Eleve": 0.9154892277867113,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Alopias superciliosus",
+    "class_field": "Elasmobranchii",
+    "year": 2023,
+    "latitude": 31.409912,
+    "longitude": -11.293945,
+    "timestamp": "2026-06-22T21:16:17.360565+00:00",
+    "species_list": [
+      {
+        "scientificName": "Alopias superciliosus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Bathymodiolus marisindicus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Echinothuriidae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Aspidodiadematidae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Echinocyamus van",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Plesiodiadema antillarum",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Prionace glauca",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Glyphocrangon longirostris",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Spatangoida",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Cidaridae",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Actinoscyphia aurelia",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Costaclis mizon",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cidaris Leske,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Aspidodiadema A.Agassiz,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Galeus murinus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Apristurus Garman,",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Pasiphaea Savigny,",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Echinoidea",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Stephanocyathus nobilis",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 31.409912,
+      "decimalLongitude": -11.293945
+    }
+  },
+  {
+    "prediction_id": "3bdcfecf-b47e-4151-93bd-c4db21b8bce9",
+    "risk": "Élevé",
+    "confidence": 0.9348024258749037,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.06101844632683905,
+      "Élevé": 0.9348024258749037
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.06101844632683905,
+    "proba_Eleve": 0.9348024258749037,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 5,
+    "scientificName": "Galeus melastomus",
+    "class_field": "Elasmobranchii",
+    "year": 2005,
+    "latitude": 29.859701,
+    "longitude": -10.415039,
+    "timestamp": "2026-06-22T21:16:38.705614+00:00",
+    "species_list": [
+      {
+        "scientificName": "Galeus melastomus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Apristurus laurussonii",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Sabinea hystrix",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Munida iris",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pachygrapsus transversus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Torpedo marmorata",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Plagusia depressa",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea tarda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pachygrapsus marmoratus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Munida rutllanti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Anemonia viridis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Siphonaria pectinata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Dipturus Rafinesque,",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Felis catus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Parapenaeus longirostris",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Plesionika acanthonotus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Plesionika heterocarpus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Perna perna",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthephyra acutifrons",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.859701,
+      "decimalLongitude": -10.415039
+    }
+  },
+  {
+    "prediction_id": "dcb43d3b-23ee-423e-9b67-c011fcbf7e0c",
+    "risk": "Élevé",
+    "confidence": 0.9285433927120168,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.0672774794897261,
+      "Élevé": 0.9285433927120168
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.0672774794897261,
+    "proba_Eleve": 0.9285433927120168,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 5,
+    "scientificName": "Parapagurus pilosimanus",
+    "class_field": "Malacostraca",
+    "year": 2005,
+    "latitude": 29.40132,
+    "longitude": -11.337891,
+    "timestamp": "2026-06-22T21:25:15.343121+00:00",
+    "species_list": [
+      {
+        "scientificName": "Parapagurus pilosimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sabinea hystrix",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Calappa granulata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelecyclus undecimdentatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Macropipus rugosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Hymenopenaeus laevis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Scyliorhinus canicula",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Flabellum chunii",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Caryophyllia smithii",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Raja Linnaeus,",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Calliotropis ottoi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella aronnax",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Alvania electa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Anatoma eximia",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Crenilabium exile",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Benthonella tenella",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Anatoma richardi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Eulimella acicula",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Micropleurotoma travailleuri",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.40132,
+      "decimalLongitude": -11.337891
+    }
+  },
+  {
+    "prediction_id": "63101e4b-9ccb-49dd-9ef5-5ece29b7f704",
+    "risk": "Élevé",
+    "confidence": 0.9285433927120167,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.0672774794897261,
+      "Élevé": 0.9285433927120167
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.0672774794897261,
+    "proba_Eleve": 0.9285433927120167,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 2,
+    "scientificName": "Pteropoda",
+    "class_field": "Gastropoda",
+    "year": 1996,
+    "latitude": 29.935895,
+    "longitude": -11.118164,
+    "timestamp": "2026-06-22T21:35:30.624510+00:00",
+    "species_list": [
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Japetella diaphana",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Processa canaliculata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus depurator",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Halielloides Bouchet",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pleurotoma milneedwardsi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Delectopecten vitreus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Nucula striatissima",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthephyra acutifrons",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Deltocyathus italicus",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Ethusina talismani",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Columbella nitidulina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Thesbia folini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Echinocyamus grandiporus",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Asthenosoma Grube,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Salenocidaris hastigera",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Papuliscala praelonga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Xanthodaphne leptalea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Seamountiella azorica",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.935895,
+      "decimalLongitude": -11.118164
+    }
+  },
+  {
+    "prediction_id": "944729d7-7914-46ce-ad56-ba2d51597674",
+    "risk": "Élevé",
+    "confidence": 0.9285433927120167,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.0672774794897261,
+      "Élevé": 0.9285433927120168
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.0672774794897261,
+    "proba_Eleve": 0.9285433927120168,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 3,
+    "scientificName": "Pteropoda",
+    "class_field": "Gastropoda",
+    "year": 1996,
+    "latitude": 29.773914,
+    "longitude": -11.052246,
+    "timestamp": "2026-06-22T21:55:02.136752+00:00",
+    "species_list": [
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa canaliculata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus depurator",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Japetella diaphana",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Goodallia gofasi",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Parapagurus pilosimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sabinea hystrix",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Calappa granulata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelecyclus undecimdentatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Macropipus rugosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Lophogaster typicus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa nouveli",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Acanthephyra acutifrons",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Halielloides Bouchet",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pleurotoma milneedwardsi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Delectopecten vitreus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Nucula striatissima",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Hymenopenaeus laevis",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.773914,
+      "decimalLongitude": -11.052246
+    }
+  },
+  {
+    "prediction_id": "5387ea46-e327-4d80-b069-7223bb5bedb6",
+    "risk": "Élevé",
+    "confidence": 0.5749718914785806,
+    "probabilities": {
+      "Faible": 0.18082223985052195,
+      "Modéré": 0.24420586867089736,
+      "Élevé": 0.5749718914785806
+    },
+    "proba_Faible": 0.18082223985052195,
+    "proba_Modere": 0.24420586867089736,
+    "proba_Eleve": 0.5749718914785806,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Miniopterus schreibersii",
+    "class_field": "Mammalia",
+    "year": 1970,
+    "latitude": 32.3696,
+    "longitude": -7.7631,
+    "timestamp": "2026-06-22T22:10:17.950729+00:00",
+    "species_list": [
+      {
+        "scientificName": "Miniopterus schreibersii",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Theba pisana",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Tingitana Evans",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Rattus norvegicus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Xeroleuca Kobelt,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Armadillo officinalis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Potomida littoralis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lutra lutra",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Eremina duroi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Margaritifera marocana",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Pseudunio marocanus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Corbicula fluminea",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Aporrhais pespelecani",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanoides tuberculata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Mus musculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Oryctolagus cuniculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus spretus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Crocidura chaouianensis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Felis catus",
+        "class_field": "Mammalia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.12,
+      "o2": 195.4,
+      "nitrate": 0.08,
+      "temp_anomaly": 0.52,
+      "thermal_oxygen_stress": 3.2,
+      "std_temp": 0.45,
+      "temporal_span": 5,
+      "decimalLatitude": 32.3696,
+      "decimalLongitude": -7.7631
+    }
+  },
+  {
+    "prediction_id": "270e2291-d860-46f8-ada9-161931b877c9",
+    "risk": "Élevé",
+    "confidence": 0.9252053607250283,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.07061551147671442,
+      "Élevé": 0.9252053607250283
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.07061551147671442,
+    "proba_Eleve": 0.9252053607250283,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Umbellula Gray,",
+    "class_field": "Anthozoa",
+    "year": 2005,
+    "latitude": 29.305561,
+    "longitude": -12.084961,
+    "timestamp": "2026-06-22T22:12:47.119674+00:00",
+    "species_list": [
+      {
+        "scientificName": "Umbellula Gray,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Rochinia carpenteri",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metapenaeus affinis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Penaeopsis serrata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea hoplocerca",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Notostomus elegans",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa edulis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Penaeus kerathurus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus vernalis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Palaemon serratus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelecyclus undecimdentatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Deania profundorum",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Acanella arbuscula",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Paramuricea grayi",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Desmophyllum pertusum",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Chelidonisis aurantiaca",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Acanthogorgia armata",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.305561,
+      "decimalLongitude": -12.084961
+    }
+  },
+  {
+    "prediction_id": "d6e66e7b-be51-45c4-93a1-01a71170ac38",
+    "risk": "Élevé",
+    "confidence": 0.9216138114292537,
+    "probabilities": {
+      "Faible": 0.006759772959547637,
+      "Modéré": 0.07162641561119876,
+      "Élevé": 0.9216138114292537
+    },
+    "proba_Faible": 0.006759772959547637,
+    "proba_Modere": 0.07162641561119876,
+    "proba_Eleve": 0.9216138114292537,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 15,
+    "scientificName": "Oocorys sulcata",
+    "class_field": "Gastropoda",
+    "year": 1883,
+    "latitude": 30.145127,
+    "longitude": -11.601563,
+    "timestamp": "2026-06-22T22:23:20.151111+00:00",
+    "species_list": [
+      {
+        "scientificName": "Oocorys sulcata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Theta chariessa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Solariella rhina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Flabellum angulare",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Calveriosoma Mortensen,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Abra profundorum",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Cuspidaria circinata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Phormosoma placenta",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Cuspidaria wollastonii",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Echinocyamus macrostomus",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Galacantha rostrata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Umbellula crassiflora",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Papuliscala praelonga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Talassia dagueneti",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Fungiacyathus marenzelleri",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Xanthodaphne leptalea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Seamountiella azorica",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Mitrella nitidulina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Panacca africana",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Ethusina talismani",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 30.145127,
+      "decimalLongitude": -11.601563
+    }
+  },
+  {
+    "prediction_id": "c4ec7d18-d187-4375-a757-c0d8ca1e4978",
+    "risk": "Élevé",
+    "confidence": 0.9285433927120168,
+    "probabilities": {
+      "Faible": 0.004179127798257315,
+      "Modéré": 0.0672774794897261,
+      "Élevé": 0.9285433927120168
+    },
+    "proba_Faible": 0.004179127798257315,
+    "proba_Modere": 0.0672774794897261,
+    "proba_Eleve": 0.9285433927120168,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 2,
+    "scientificName": "Pteropoda",
+    "class_field": "Gastropoda",
+    "year": 1996,
+    "latitude": 29.802518,
+    "longitude": -11.337891,
+    "timestamp": "2026-06-22T23:01:42.190244+00:00",
+    "species_list": [
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Halielloides Bouchet",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pleurotoma milneedwardsi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Delectopecten vitreus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Nucula striatissima",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Fungiacyathus marenzelleri",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Galacantha rostrata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Echinocyamus macrostomus",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Plesiodiadema antillarum",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Calveriosoma Mortensen,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Deltocyathus italicus",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Parapagurus pilosimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Ethusina talismani",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Columbella nitidulina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Thesbia folini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Echinocyamus grandiporus",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Asthenosoma Grube,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Salenocidaris hastigera",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Papuliscala praelonga",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 8.0,
+      "o2": 7.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 3,
+      "decimalLatitude": 29.802518,
+      "decimalLongitude": -11.337891
+    }
+  },
+  {
+    "prediction_id": "0497ca91-f007-4eaf-87f7-9b60c39ee97d",
+    "risk": "Faible",
+    "confidence": 0.5843586520073525,
+    "probabilities": {
+      "Faible": 0.5843586520073525,
+      "Modéré": 0.35947094441488736,
+      "Élevé": 0.05617040357775995
+    },
+    "proba_Faible": 0.5843586520073525,
+    "proba_Modere": 0.35947094441488736,
+    "proba_Eleve": 0.05617040357775995,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 88,
+    "scientificName": "Cetorhinus maximus",
+    "class_field": "Elasmobranchii",
+    "year": 1958,
+    "latitude": 33.59,
+    "longitude": -7.59,
+    "timestamp": "2026-06-23T18:56:13.618171+00:00",
+    "species_list": [
+      {
+        "scientificName": "Cetorhinus maximus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Pachygrapsus transversus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Perna perna",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Tapes decussata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Hystrix cristata",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Phacochoerus africanus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lynx Kerr,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mellivora Storr,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ellobius Fischer,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lepus capensis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Serengetilagus Dietrich,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Camelus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Rabaticeras Ennouchi,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Hippopotamus sirensis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus spec",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Bovidae",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gazella Blainville,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Connochaetes Lichtenstein,",
+        "class_field": "Mammalia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.07,
+      "o2": 240.0,
+      "nitrate": 0.05,
+      "temp_anomaly": -1.5,
+      "thermal_oxygen_stress": 0.1,
+      "std_temp": 0.3,
+      "temporal_span": 120,
+      "decimalLatitude": 33.59,
+      "decimalLongitude": -7.59
+    }
+  },
+  {
+    "prediction_id": "28fc20ce-181b-4edd-a3b5-b9d8109aa2a7",
+    "risk": "Élevé",
+    "confidence": 0.9392315281933528,
+    "probabilities": {
+      "Faible": 0.003415856712228497,
+      "Modéré": 0.05735261509441902,
+      "Élevé": 0.9392315281933528
+    },
+    "proba_Faible": 0.003415856712228497,
+    "proba_Modere": 0.05735261509441902,
+    "proba_Eleve": 0.9392315281933528,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 2,
+    "scientificName": "Cassididae",
+    "class_field": "Gastropoda",
+    "year": 1963,
+    "latitude": 27.15,
+    "longitude": -13.2,
+    "timestamp": "2026-06-23T18:59:00.689562+00:00",
+    "species_list": [
+      {
+        "scientificName": "Cassididae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Psammomys obesus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Marginella senegalensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Monoplex parthenopeus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Clanculus cruciatus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Siphonaria pectinata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cabestana cutacea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Crepidula unguiformis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Calliostoma zizyphinum",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Persicula blanda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Patella depressa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Semicassis saburon",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Obelus pumilio",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Dorsanum miran",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Crepidula porcellana",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Turritella turbona",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Hexaplex saharicus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cerastoderma edule",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Venus verrucosa",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Pitar tumens",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.01,
+      "o2": 222.0,
+      "nitrate": 0.8,
+      "temp_anomaly": 3.5,
+      "thermal_oxygen_stress": 0.75,
+      "std_temp": 2.5,
+      "temporal_span": 20,
+      "decimalLatitude": 27.15,
+      "decimalLongitude": -13.2
+    }
+  },
+  {
+    "prediction_id": "9eae7800-47b2-4bca-b715-75a5d37843a9",
+    "risk": "Élevé",
+    "confidence": 0.5591826123163943,
+    "probabilities": {
+      "Faible": 0.07005367708503173,
+      "Modéré": 0.3707637105985742,
+      "Élevé": 0.5591826123163942
+    },
+    "proba_Faible": 0.07005367708503173,
+    "proba_Modere": 0.3707637105985742,
+    "proba_Eleve": 0.5591826123163942,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 119,
+    "scientificName": "Armadillidium vulgare",
+    "class_field": "Malacostraca",
+    "year": 2023,
+    "latitude": 30.42,
+    "longitude": -9.6,
+    "timestamp": "2026-06-23T19:00:51.954102+00:00",
+    "species_list": [
+      {
+        "scientificName": "Armadillidium vulgare",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Epitonium jolyi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Spiralina marthinae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pseudacteon Thiele,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gibberula secreta",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Donax trunculus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Ensis ensis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Spisula subtruncata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Anomia ephippium",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Macomangulus tenuis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Polititapes durus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Donax semistriatus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Fissurella nubecula",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella desjardini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella sebastiani",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Tricolia pullus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pharus legumen",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthocardia paucicostata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Mytilus galloprovincialis",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.05,
+      "o2": 232.0,
+      "nitrate": 0.25,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.8,
+      "temporal_span": 70,
+      "decimalLatitude": 30.42,
+      "decimalLongitude": -9.6
+    }
+  },
+  {
+    "prediction_id": "4b48fd69-bc9b-47f3-88de-2f683c40f6f9",
+    "risk": "Élevé",
+    "confidence": 0.5591826123163943,
+    "probabilities": {
+      "Faible": 0.07005367708503173,
+      "Modéré": 0.3707637105985742,
+      "Élevé": 0.5591826123163944
+    },
+    "proba_Faible": 0.07005367708503173,
+    "proba_Modere": 0.3707637105985742,
+    "proba_Eleve": 0.5591826123163944,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 119,
+    "scientificName": "Armadillidium vulgare",
+    "class_field": "Malacostraca",
+    "year": 2023,
+    "latitude": 30.42,
+    "longitude": -9.6,
+    "timestamp": "2026-06-23T19:01:08.192483+00:00",
+    "species_list": [
+      {
+        "scientificName": "Armadillidium vulgare",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Epitonium jolyi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Spiralina marthinae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pseudacteon Thiele,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gibberula secreta",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Donax trunculus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Ensis ensis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Spisula subtruncata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Anomia ephippium",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Macomangulus tenuis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Polititapes durus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Donax semistriatus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Fissurella nubecula",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella desjardini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella sebastiani",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Tricolia pullus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pharus legumen",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthocardia paucicostata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Mytilus galloprovincialis",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.05,
+      "o2": 232.0,
+      "nitrate": 0.25,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.8,
+      "temporal_span": 70,
+      "decimalLatitude": 30.42,
+      "decimalLongitude": -9.6
+    }
+  },
+  {
+    "prediction_id": "67267af3-93df-4588-b05b-c90c25a20249",
+    "risk": "Modéré",
+    "confidence": 0.4475646187800962,
+    "probabilities": {
+      "Faible": 0.21729990331261248,
+      "Modéré": 0.44756461878009624,
+      "Élevé": 0.3351354779072912
+    },
+    "proba_Faible": 0.21729990331261248,
+    "proba_Modere": 0.44756461878009624,
+    "proba_Eleve": 0.3351354779072912,
+    "target_risk_category": "Modéré",
+    "richesse_specifique": 119,
+    "scientificName": "Armadillidium vulgare",
+    "class_field": "Malacostraca",
+    "year": 2023,
+    "latitude": 30.42,
+    "longitude": -9.6,
+    "timestamp": "2026-06-23T19:01:20.880964+00:00",
+    "species_list": [
+      {
+        "scientificName": "Armadillidium vulgare",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Epitonium jolyi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Spiralina marthinae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pseudacteon Thiele,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gibberula secreta",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Donax trunculus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Ensis ensis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Spisula subtruncata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Anomia ephippium",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Macomangulus tenuis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Polititapes durus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Donax semistriatus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Fissurella nubecula",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella desjardini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella sebastiani",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Tricolia pullus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pharus legumen",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthocardia paucicostata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Mytilus galloprovincialis",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.07,
+      "o2": 232.0,
+      "nitrate": 0.25,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.8,
+      "temporal_span": 70,
+      "decimalLatitude": 30.42,
+      "decimalLongitude": -9.6
+    }
+  },
+  {
+    "prediction_id": "cbe203ff-dffa-468a-b029-6459ed12a975",
+    "risk": "Modéré",
+    "confidence": 0.44756461878009624,
+    "probabilities": {
+      "Faible": 0.21729990331261245,
+      "Modéré": 0.44756461878009624,
+      "Élevé": 0.33513547790729126
+    },
+    "proba_Faible": 0.21729990331261245,
+    "proba_Modere": 0.44756461878009624,
+    "proba_Eleve": 0.33513547790729126,
+    "target_risk_category": "Modéré",
+    "richesse_specifique": 119,
+    "scientificName": "Armadillidium vulgare",
+    "class_field": "Malacostraca",
+    "year": 2023,
+    "latitude": 30.42,
+    "longitude": -9.6,
+    "timestamp": "2026-06-23T19:05:33.252359+00:00",
+    "species_list": [
+      {
+        "scientificName": "Armadillidium vulgare",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Epitonium jolyi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Spiralina marthinae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pseudacteon Thiele,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gibberula secreta",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Donax trunculus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Ensis ensis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Spisula subtruncata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Anomia ephippium",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Macomangulus tenuis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Polititapes durus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Donax semistriatus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Fissurella nubecula",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella desjardini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Marginella sebastiani",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Tricolia pullus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pharus legumen",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthocardia paucicostata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Mytilus galloprovincialis",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.07,
+      "o2": 232.0,
+      "nitrate": 0.25,
+      "temp_anomaly": 1.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.8,
+      "temporal_span": 70,
+      "decimalLatitude": 30.42,
+      "decimalLongitude": -9.6
+    }
+  },
+  {
+    "prediction_id": "b060cb27-8f2c-476c-961f-3720bfdc4d45",
+    "risk": "Élevé",
+    "confidence": 0.9392315281933528,
+    "probabilities": {
+      "Faible": 0.0034158567122284968,
+      "Modéré": 0.05735261509441903,
+      "Élevé": 0.9392315281933528
+    },
+    "proba_Faible": 0.0034158567122284968,
+    "proba_Modere": 0.05735261509441903,
+    "proba_Eleve": 0.9392315281933528,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 2,
+    "scientificName": "Cassididae",
+    "class_field": "Gastropoda",
+    "year": 1963,
+    "latitude": 27.15,
+    "longitude": -13.2,
+    "timestamp": "2026-06-23T19:16:21.488236+00:00",
+    "species_list": [
+      {
+        "scientificName": "Cassididae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Psammomys obesus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Marginella senegalensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Monoplex parthenopeus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Clanculus cruciatus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Siphonaria pectinata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cabestana cutacea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Crepidula unguiformis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Calliostoma zizyphinum",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Persicula blanda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Patella depressa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Semicassis saburon",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Obelus pumilio",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Dorsanum miran",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Crepidula porcellana",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Turritella turbona",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Hexaplex saharicus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cerastoderma edule",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Venus verrucosa",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Pitar tumens",
+        "class_field": "Bivalvia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.01,
+      "o2": 222.0,
+      "nitrate": 0.8,
+      "temp_anomaly": 3.5,
+      "thermal_oxygen_stress": 0.75,
+      "std_temp": 2.5,
+      "temporal_span": 20,
+      "decimalLatitude": 27.15,
+      "decimalLongitude": -13.2
+    }
+  },
+  {
+    "prediction_id": "1144ae01-b8cb-4aed-9999-e4ee92380315",
+    "risk": "Faible",
+    "confidence": 0.5843586520073525,
+    "probabilities": {
+      "Faible": 0.5843586520073525,
+      "Modéré": 0.35947094441488736,
+      "Élevé": 0.05617040357775996
+    },
+    "proba_Faible": 0.5843586520073525,
+    "proba_Modere": 0.35947094441488736,
+    "proba_Eleve": 0.05617040357775996,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 88,
+    "scientificName": "Cetorhinus maximus",
+    "class_field": "Elasmobranchii",
+    "year": 1958,
+    "latitude": 33.59,
+    "longitude": -7.59,
+    "timestamp": "2026-06-23T19:22:43.540688+00:00",
+    "species_list": [
+      {
+        "scientificName": "Cetorhinus maximus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Pachygrapsus transversus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Perna perna",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Tapes decussata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Hystrix cristata",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Phacochoerus africanus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lynx Kerr,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mellivora Storr,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ellobius Fischer,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Lepus capensis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Serengetilagus Dietrich,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Camelus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Rabaticeras Ennouchi,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Hippopotamus sirensis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus spec",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Bovidae",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gazella Blainville,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Connochaetes Lichtenstein,",
+        "class_field": "Mammalia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.07,
+      "o2": 240.0,
+      "nitrate": 0.05,
+      "temp_anomaly": -1.5,
+      "thermal_oxygen_stress": 0.1,
+      "std_temp": 0.3,
+      "temporal_span": 120,
+      "decimalLatitude": 33.59,
+      "decimalLongitude": -7.59
+    }
+  },
+  {
+    "prediction_id": "56a7b7a4-bf75-42e4-8963-734bf8d14056",
+    "risk": "Faible",
+    "confidence": 0.6284347018111772,
+    "probabilities": {
+      "Faible": 0.6284347018111771,
+      "Modéré": 0.30805545993352323,
+      "Élevé": 0.0635098382552995
+    },
+    "proba_Faible": 0.6284347018111771,
+    "proba_Modere": 0.30805545993352323,
+    "proba_Eleve": 0.0635098382552995,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 5,
+    "scientificName": "Paracyathus pulchellus",
+    "class_field": "Anthozoa",
+    "year": 2008,
+    "latitude": 36.0,
+    "longitude": -6.0,
+    "timestamp": "2026-06-24T20:52:08.595391+00:00",
+    "species_list": [
+      {
+        "scientificName": "Paracyathus pulchellus",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Caryophyllia cyathus",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Astroides calycularis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Physeter macrocephalus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Balaenoptera borealis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Xanthidae",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Monomyces pygmaea",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Eusirus longipes",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Vibilia kroyeri",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Orcinus orca",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Globicephala melas",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Leucosiidae",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Ranella olearium",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Mitrella hernandezi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pandalus Leach,",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Hemityphis tenuimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Lophelia pertusa",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Rhinolophus mehelyi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mitrella canariensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Eguchipsammia gaditana",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 8.09,
+      "o2": 250.0,
+      "nitrate": 0.15,
+      "temp_anomaly": 1.4,
+      "thermal_oxygen_stress": 0.1,
+      "std_temp": 0.35,
+      "temporal_span": 71,
+      "decimalLatitude": 36.0,
+      "decimalLongitude": -6.0
+    }
+  },
+  {
+    "prediction_id": "49fe4f7e-d1ac-482d-b7b2-ddaa0b6648c0",
+    "risk": "Faible",
+    "confidence": 0.5352682006956045,
+    "probabilities": {
+      "Faible": 0.5352682006956045,
+      "Modéré": 0.3672672066981194,
+      "Élevé": 0.09746459260627616
+    },
+    "proba_Faible": 0.5352682006956045,
+    "proba_Modere": 0.3672672066981194,
+    "proba_Eleve": 0.09746459260627616,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 5,
+    "scientificName": "Palaeoryctidae",
+    "class_field": "Mammalia",
+    "year": 2008,
+    "latitude": 32.0,
+    "longitude": -7.0,
+    "timestamp": "2026-06-24T21:15:44.601915+00:00",
+    "species_list": [
+      {
+        "scientificName": "Palaeoryctidae",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Tinerhodon disputatum",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Theodoxus fluviatilis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Potamon algeriense",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Otala lactea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Margaritifera marocana",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lutra lutra",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Melanopsis A.Férussac,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Galathea weinfurteri",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Galathea keiji",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea crassa",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea carteri",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Cancer strigosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Decapoda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea damesi",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea arborinsularis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea tricarinata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Galathea berica",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Glyphea lyrica",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 8.09,
+      "o2": 280.0,
+      "nitrate": 0.1,
+      "temp_anomaly": 1.5,
+      "thermal_oxygen_stress": 0.29,
+      "std_temp": 0.35,
+      "temporal_span": 80,
+      "decimalLatitude": 32.0,
+      "decimalLongitude": -7.0
+    }
+  },
+  {
+    "prediction_id": "bacd2e5f-fdbe-4a04-9b61-e7700064e329",
+    "risk": "Modéré",
+    "confidence": 0.6810766248104245,
+    "probabilities": {
+      "Faible": 0.020187751127980907,
+      "Modéré": 0.6810766248104246,
+      "Élevé": 0.2987356240615943
+    },
+    "proba_Faible": 0.020187751127980907,
+    "proba_Modere": 0.6810766248104246,
+    "proba_Eleve": 0.2987356240615943,
+    "target_risk_category": "Modéré",
+    "richesse_specifique": 2,
+    "scientificName": "Atlantoxerus getulus",
+    "class_field": "Mammalia",
+    "year": 2025,
+    "latitude": 29.234283,
+    "longitude": -9.507294,
+    "timestamp": "2026-06-26T08:20:46.658749+00:00",
+    "species_list": [
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Vulpes vulpes",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Eremina vermiculosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Atelerix algirus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Rumina decollata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Meriones shawi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Theba solimae",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gerbillus Desmarest,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Elephantulus Thomas",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Porcellio saharaiensis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Hystrix cristata",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Sphincterochila Ancey,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Gazella cuvieri",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Genetta genetta",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Melanopsis A.Férussac,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Loxana rerayana",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Theba subdentata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Canis lupaster",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Rumina saharica",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Camelus dromedarius",
+        "class_field": "Mammalia"
+      }
+    ],
+    "input_features": {
+      "ph": 8.06,
+      "o2": 234.0,
+      "nitrate": 0.15,
+      "temp_anomaly": 1.5,
+      "thermal_oxygen_stress": 0.29,
+      "std_temp": 0.35,
+      "temporal_span": 71,
+      "decimalLatitude": 29.234283,
+      "decimalLongitude": -9.507294
+    }
+  },
+  {
+    "prediction_id": "a1b356b5-e5cb-4d7c-826a-2571f3c7809b",
+    "risk": "Faible",
+    "confidence": 0.5122398327954797,
+    "probabilities": {
+      "Faible": 0.5122398327954797,
+      "Modéré": 0.2344934280989228,
+      "Élevé": 0.25326673910559744
+    },
+    "proba_Faible": 0.5122398327954797,
+    "proba_Modere": 0.2344934280989228,
+    "proba_Eleve": 0.25326673910559744,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 1,
+    "scientificName": "Paguristes eremita",
+    "class_field": "Malacostraca",
+    "year": 2011,
+    "latitude": 28.998532,
+    "longitude": -12.65625,
+    "timestamp": "2026-06-26T09:37:01.868470+00:00",
+    "species_list": [
+      {
+        "scientificName": "Paguristes eremita",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Aristaeomorpha foliacea",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Spinolambrus macrochelos",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Inachus thoracicus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Penaeopsis serrata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metapenaeus affinis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Plesionika ensis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Paguridium minimum",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Chlorotocus crassicornis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Plesionika narval",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa nouveli",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea hoplocerca",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Rochinia carpenteri",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "BOLD:ACJ9437",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Aegaeon cataphractus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Calappa granulata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Goneplax rhomboides",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Maja squinado",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 9.0,
+      "o2": 250.0,
+      "nitrate": 0.2,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 0.4,
+      "std_temp": 0.6,
+      "temporal_span": 50,
+      "decimalLatitude": 28.998532,
+      "decimalLongitude": -12.65625
+    }
+  },
+  {
+    "prediction_id": "b9956427-2a83-4f38-b8e3-6dffa06534f0",
+    "risk": "Faible",
+    "confidence": 0.5226004946285342,
+    "probabilities": {
+      "Faible": 0.5226004946285342,
+      "Modéré": 0.353996872364232,
+      "Élevé": 0.12340263300723388
+    },
+    "proba_Faible": 0.5226004946285342,
+    "proba_Modere": 0.353996872364232,
+    "proba_Eleve": 0.12340263300723388,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 3,
+    "scientificName": "Processa canaliculata",
+    "class_field": "Malacostraca",
+    "year": 2011,
+    "latitude": 29.809505,
+    "longitude": -10.750315,
+    "timestamp": "2026-06-26T10:21:03.864105+00:00",
+    "species_list": [
+      {
+        "scientificName": "Processa canaliculata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus depurator",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Japetella diaphana",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Goodallia gofasi",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Acanthephyra acutifrons",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa nouveli",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Lophogaster typicus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Macropodia longipes",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Munida curvimana",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Aegaeon cataphractus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Rissoides pallidus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Galeus melastomus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Pasiphaea tarda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Apristurus laurussonii",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Sabinea hystrix",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Histioteuthis meleagroteuthis",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Galiteuthis armata",
+        "class_field": "Cephalopoda"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 250.0,
+      "nitrate": 0.2,
+      "temp_anomaly": 1.2,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.4,
+      "temporal_span": 50,
+      "decimalLatitude": 29.809505,
+      "decimalLongitude": -10.750315
+    }
+  },
+  {
+    "prediction_id": "82779b8b-3df1-4683-8ca4-f16ef192fc0c",
+    "risk": "Faible",
+    "confidence": 0.5226004946285342,
+    "probabilities": {
+      "Faible": 0.5226004946285342,
+      "Modéré": 0.26066423283055895,
+      "Élevé": 0.21673527254090683
+    },
+    "proba_Faible": 0.5226004946285342,
+    "proba_Modere": 0.26066423283055895,
+    "proba_Eleve": 0.21673527254090683,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 1,
+    "scientificName": "Metacrangon jacqueti",
+    "class_field": "Malacostraca",
+    "year": 2005,
+    "latitude": 29.917117,
+    "longitude": -10.556931,
+    "timestamp": "2026-06-26T12:11:00.127415+00:00",
+    "species_list": [
+      {
+        "scientificName": "Metacrangon jacqueti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea tarda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Galeus melastomus",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Acanthephyra acutifrons",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sabinea hystrix",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Apristurus laurussonii",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Macropodia longipes",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Munida curvimana",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Aegaeon cataphractus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Rissoides pallidus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Munida iris",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Munida rutllanti",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Japetella diaphana",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Pachygrapsus transversus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Dipturus Rafinesque,",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Processa canaliculata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus depurator",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Torpedo marmorata",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Histioteuthis meleagroteuthis",
+        "class_field": "Cephalopoda"
+      }
+    ],
+    "input_features": {
+      "ph": 9.0,
+      "o2": 250.0,
+      "nitrate": 0.2,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 0.5,
+      "std_temp": 0.4,
+      "temporal_span": 50,
+      "decimalLatitude": 29.917117,
+      "decimalLongitude": -10.556931
+    }
+  },
+  {
+    "prediction_id": "4f2e0215-21e7-435b-a2e3-f27a32778556",
+    "risk": "Faible",
+    "confidence": 0.45235536961102596,
+    "probabilities": {
+      "Faible": 0.452355369611026,
+      "Modéré": 0.2642395378424306,
+      "Élevé": 0.2834050925465432
+    },
+    "proba_Faible": 0.452355369611026,
+    "proba_Modere": 0.2642395378424306,
+    "proba_Eleve": 0.2834050925465432,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 2,
+    "scientificName": "Gazella cuvieri",
+    "class_field": "Mammalia",
+    "year": 2012,
+    "latitude": 27.372039,
+    "longitude": -11.172346,
+    "timestamp": "2026-06-26T12:12:41.145850+00:00",
+    "species_list": [
+      {
+        "scientificName": "Gazella cuvieri",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ammotragus lervia",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Psammomys obesus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus Erxleben,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Redonia Rouault,",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Thoralispira laevis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Canis anthus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gazella dorcas",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Meriones shawi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Pseudopagurus granulimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelerix algirus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus jaculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Acanthophyllum Dybowski,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Thamnophyllum Penecke,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heliolites Dana,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Alveolites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Coenites Eichwald,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Favosites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heterophrentis Billings,",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 1.5,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 0.4,
+      "temporal_span": 60,
+      "decimalLatitude": 27.372039,
+      "decimalLongitude": -11.172346
+    }
+  },
+  {
+    "prediction_id": "a61e898b-a161-4e11-9f5e-1c0214aa68fb",
+    "risk": "Faible",
+    "confidence": 0.42866249826855485,
+    "probabilities": {
+      "Faible": 0.42866249826855485,
+      "Modéré": 0.26938903297682026,
+      "Élevé": 0.3019484687546248
+    },
+    "proba_Faible": 0.42866249826855485,
+    "proba_Modere": 0.26938903297682026,
+    "proba_Eleve": 0.3019484687546248,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 2,
+    "scientificName": "Gazella cuvieri",
+    "class_field": "Mammalia",
+    "year": 2012,
+    "latitude": 27.372039,
+    "longitude": -11.172346,
+    "timestamp": "2026-06-26T12:13:18.984170+00:00",
+    "species_list": [
+      {
+        "scientificName": "Gazella cuvieri",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ammotragus lervia",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Psammomys obesus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus Erxleben,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Redonia Rouault,",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Thoralispira laevis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Canis anthus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gazella dorcas",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Meriones shawi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Pseudopagurus granulimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelerix algirus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus jaculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Acanthophyllum Dybowski,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Thamnophyllum Penecke,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heliolites Dana,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Alveolites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Coenites Eichwald,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Favosites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heterophrentis Billings,",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 10.0,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 0.4,
+      "temporal_span": 60,
+      "decimalLatitude": 27.372039,
+      "decimalLongitude": -11.172346
+    }
+  },
+  {
+    "prediction_id": "de8b5548-1a6f-4c2d-83be-9e78d64683cc",
+    "risk": "Faible",
+    "confidence": 0.42961171134361675,
+    "probabilities": {
+      "Faible": 0.4296117113436167,
+      "Modéré": 0.25249212908368385,
+      "Élevé": 0.3178961595726993
+    },
+    "proba_Faible": 0.4296117113436167,
+    "proba_Modere": 0.25249212908368385,
+    "proba_Eleve": 0.3178961595726993,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 2,
+    "scientificName": "Gazella cuvieri",
+    "class_field": "Mammalia",
+    "year": 2012,
+    "latitude": 27.372039,
+    "longitude": -11.172346,
+    "timestamp": "2026-06-26T12:13:25.901233+00:00",
+    "species_list": [
+      {
+        "scientificName": "Gazella cuvieri",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ammotragus lervia",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Psammomys obesus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus Erxleben,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Redonia Rouault,",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lepus Linnaeus,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Thoralispira laevis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Canis anthus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gazella dorcas",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Meriones shawi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Pseudopagurus granulimanus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Atelerix algirus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus jaculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Acanthophyllum Dybowski,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Thamnophyllum Penecke,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heliolites Dana,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Alveolites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Coenites Eichwald,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Favosites Lamarck,",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Heterophrentis Billings,",
+        "class_field": "Anthozoa"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 10.0,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 5.0,
+      "temporal_span": 60,
+      "decimalLatitude": 27.372039,
+      "decimalLongitude": -11.172346
+    }
+  },
+  {
+    "prediction_id": "50343702-7d17-40c3-b40a-b1c537f23cc6",
+    "risk": "Faible",
+    "confidence": 0.42825366618611077,
+    "probabilities": {
+      "Faible": 0.4282536661861108,
+      "Modéré": 0.3500008999824712,
+      "Élevé": 0.2217454338314178
+    },
+    "proba_Faible": 0.4282536661861108,
+    "proba_Modere": 0.3500008999824712,
+    "proba_Eleve": 0.2217454338314178,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 34,
+    "scientificName": "Tubulosmilia regularis",
+    "class_field": "Anthozoa",
+    "year": 2008,
+    "latitude": 32.064215,
+    "longitude": -5.19403,
+    "timestamp": "2026-06-26T12:13:34.514933+00:00",
+    "species_list": [
+      {
+        "scientificName": "Tubulosmilia regularis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia magna",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Podosmilia horologium",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia subphaceloida",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Axosmilia amellagouensis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Distichophyllia pauciseptata",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Decapoda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Porcellionides pruinosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sphaeroma venustissimum",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Myosotella myosotis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis cariosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Sphincterochila candidissima",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis praerosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala Schumacher,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala lactea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Fusiturris undatiruga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Aporrhais senegalensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cymbium cucumis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Xeroleuca mograbina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Theba subdentata",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 10.0,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 5.0,
+      "temporal_span": 60,
+      "decimalLatitude": 32.064215,
+      "decimalLongitude": -5.19403
+    }
+  },
+  {
+    "prediction_id": "ab5dde09-ba9a-46a5-be78-0119b6dcf938",
+    "risk": "Faible",
+    "confidence": 0.4282536661861108,
+    "probabilities": {
+      "Faible": 0.4282536661861108,
+      "Modéré": 0.35000089998247125,
+      "Élevé": 0.2217454338314178
+    },
+    "proba_Faible": 0.4282536661861108,
+    "proba_Modere": 0.35000089998247125,
+    "proba_Eleve": 0.2217454338314178,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 34,
+    "scientificName": "Tubulosmilia regularis",
+    "class_field": "Anthozoa",
+    "year": 2008,
+    "latitude": 32.064215,
+    "longitude": -5.19403,
+    "timestamp": "2026-06-26T12:13:37.148484+00:00",
+    "species_list": [
+      {
+        "scientificName": "Tubulosmilia regularis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia magna",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Podosmilia horologium",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia subphaceloida",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Axosmilia amellagouensis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Distichophyllia pauciseptata",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Decapoda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Porcellionides pruinosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sphaeroma venustissimum",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Myosotella myosotis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis cariosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Sphincterochila candidissima",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis praerosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala Schumacher,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala lactea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Fusiturris undatiruga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Aporrhais senegalensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cymbium cucumis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Xeroleuca mograbina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Theba subdentata",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 10.0,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 5.0,
+      "temporal_span": 60,
+      "decimalLatitude": 32.064215,
+      "decimalLongitude": -5.19403
+    }
+  },
+  {
+    "prediction_id": "7273d221-1037-4b95-9473-c9a6ea9dc40d",
+    "risk": "Faible",
+    "confidence": 0.4599168068444719,
+    "probabilities": {
+      "Faible": 0.4599168068444719,
+      "Modéré": 0.32747488609081704,
+      "Élevé": 0.21260830706471093
+    },
+    "proba_Faible": 0.4599168068444719,
+    "proba_Modere": 0.32747488609081704,
+    "proba_Eleve": 0.21260830706471093,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 34,
+    "scientificName": "Tubulosmilia regularis",
+    "class_field": "Anthozoa",
+    "year": 2008,
+    "latitude": 32.064215,
+    "longitude": -5.19403,
+    "timestamp": "2026-06-26T12:13:45.553911+00:00",
+    "species_list": [
+      {
+        "scientificName": "Tubulosmilia regularis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia magna",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Podosmilia horologium",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Proleptophyllia subphaceloida",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Axosmilia amellagouensis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Distichophyllia pauciseptata",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Decapoda",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Porcellionides pruinosus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Sphaeroma venustissimum",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Myosotella myosotis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis cariosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Sphincterochila candidissima",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Melanopsis praerosa",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala Schumacher,",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Otala lactea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Fusiturris undatiruga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Aporrhais senegalensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Cymbium cucumis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Xeroleuca mograbina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Theba subdentata",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 200.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 10.0,
+      "thermal_oxygen_stress": 0.2,
+      "std_temp": 5.0,
+      "temporal_span": 200,
+      "decimalLatitude": 32.064215,
+      "decimalLongitude": -5.19403
+    }
+  },
+  {
+    "prediction_id": "9617ff80-0f88-4f1c-be26-4e74a7deed55",
+    "risk": "Élevé",
+    "confidence": 0.9003096929989997,
+    "probabilities": {
+      "Faible": 0.06499817410353331,
+      "Modéré": 0.034692132897467295,
+      "Élevé": 0.9003096929989997
+    },
+    "proba_Faible": 0.06499817410353331,
+    "proba_Modere": 0.034692132897467295,
+    "proba_Eleve": 0.9003096929989997,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 2,
+    "scientificName": "Myotis zenatius",
+    "class_field": "Mammalia",
+    "year": 2025,
+    "latitude": 33.943614,
+    "longitude": -4.490699,
+    "timestamp": "2026-06-26T12:14:13.413239+00:00",
+    "species_list": [
+      {
+        "scientificName": "Myotis zenatius",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Melanopsis fasensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Ifrania bahhouensis",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Lutra lutra",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Ferussacia folliculum",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Corbicula fluminea",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Potomida littoralis",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Macaca sylvanus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "BOLD:AEB6869",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pipistrellus kuhlii",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Plecotus austriacus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus musculus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Pachyuromys duprasi",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Drusia alexantoni",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Rhinolophus ferrumequinum",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Vulpes vulpes",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Gerbillus Desmarest,",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Jaculus orientalis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Miniopterus schreibersii",
+        "class_field": "Mammalia"
+      }
+    ],
+    "input_features": {
+      "ph": 7.0,
+      "o2": 200.0,
+      "nitrate": 0.2,
+      "temp_anomaly": 5.0,
+      "thermal_oxygen_stress": 5.0,
+      "std_temp": 2.0,
+      "temporal_span": 70,
+      "decimalLatitude": 33.943614,
+      "decimalLongitude": -4.490699
+    }
+  },
+  {
+    "prediction_id": "af4c61fb-1ed9-48c9-9de3-69537b683133",
+    "risk": "Élevé",
+    "confidence": 0.948976136194416,
+    "probabilities": {
+      "Faible": 0.0044825179008719344,
+      "Modéré": 0.046541345904712095,
+      "Élevé": 0.948976136194416
+    },
+    "proba_Faible": 0.0044825179008719344,
+    "proba_Modere": 0.046541345904712095,
+    "proba_Eleve": 0.948976136194416,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 5,
+    "scientificName": "Scyllarus subarctus",
+    "class_field": "Malacostraca",
+    "year": 2011,
+    "latitude": 33.797663,
+    "longitude": -8.62277,
+    "timestamp": "2026-06-26T13:42:30.059175+00:00",
+    "species_list": [
+      {
+        "scientificName": "Scyllarus subarctus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa edulis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Achaeus gracilis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Peponocyathus stimpsonii",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Physeter macrocephalus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Macropodia longipes",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa elegantula",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Stephanotrochus diadema",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Caryophyllia smithii",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Caryophyllia ambrosia",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Stephanocyathus nobilis",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Macropipus tuberculatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Tindaria perrieri",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Plesionika narval",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Hadropenaeus affinis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Bathynectes maravigna",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Heptranchias perlo",
+        "class_field": "Elasmobranchii"
+      },
+      {
+        "scientificName": "Timoclea ovata",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Anchialina agilis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Schistomysis spiritus",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 0.5,
+      "o2": 170.0,
+      "nitrate": 2.0,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 55,
+      "decimalLatitude": 33.797663,
+      "decimalLongitude": -8.62277
+    }
+  },
+  {
+    "prediction_id": "f52617fd-0886-4157-9563-96c01110aec8",
+    "risk": "Élevé",
+    "confidence": 0.43928388968272436,
+    "probabilities": {
+      "Faible": 0.23745295460201826,
+      "Modéré": 0.3232631557152573,
+      "Élevé": 0.43928388968272436
+    },
+    "proba_Faible": 0.23745295460201826,
+    "proba_Modere": 0.3232631557152573,
+    "proba_Eleve": 0.43928388968272436,
+    "target_risk_category": "Élevé",
+    "richesse_specifique": 1,
+    "scientificName": "Atlantoxerus getulus",
+    "class_field": "Mammalia",
+    "year": 2015,
+    "latitude": 30.335218,
+    "longitude": -8.490896,
+    "timestamp": "2026-06-26T13:55:27.184591+00:00",
+    "species_list": [
+      {
+        "scientificName": "Atlantoxerus getulus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Physella acuta",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Meriones crassus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Otala lactea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Bulinus truncatus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Ambigolimax valentianus",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Genetta genetta",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Vulpes vulpes",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "BOLD:ACQ3655",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Nuculites Conrad,",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Cardiolaria Munier-Chalmas,",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Lutra lutra",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Armadillidium vulgare",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Mastomys erythroleucus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Felis catus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Rumina decollata",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Meriones grandis",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Mus spretus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Melanopsis tingitana",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Massylaea Möllendorff,",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 9.0,
+      "o2": 150.0,
+      "nitrate": 1.0,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 1.0,
+      "std_temp": 1.0,
+      "temporal_span": 77,
+      "decimalLatitude": 30.335218,
+      "decimalLongitude": -8.490896
+    }
+  },
+  {
+    "prediction_id": "96ba759f-085d-4674-8090-d747088159df",
+    "risk": "Modéré",
+    "confidence": 0.39228483853850177,
+    "probabilities": {
+      "Faible": 0.31956869503885854,
+      "Modéré": 0.39228483853850177,
+      "Élevé": 0.28814646642263975
+    },
+    "proba_Faible": 0.31956869503885854,
+    "proba_Modere": 0.39228483853850177,
+    "proba_Eleve": 0.28814646642263975,
+    "target_risk_category": "Modéré",
+    "richesse_specifique": 1,
+    "scientificName": "Physeter macrocephalus",
+    "class_field": "Mammalia",
+    "year": 2008,
+    "latitude": 32.398774,
+    "longitude": -10.469015,
+    "timestamp": "2026-06-26T13:58:53.189788+00:00",
+    "species_list": [
+      {
+        "scientificName": "Physeter macrocephalus",
+        "class_field": "Mammalia"
+      },
+      {
+        "scientificName": "Plesionika heterocarpus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Inachus dorsettensis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Macropipus tuberculatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Aegaeon cataphractus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Systellaspis pellucida",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea multidentata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Macropodia longipes",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Plesionika carinata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pagurus excavatus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Pasiphaea sivado",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Goneplax rhomboides",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Calveriosoma hystrix",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Corystes cassivelaunus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Scyllarus subarctus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Homola barbata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Processa edulis",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Asthenognathus atlanticus",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Spiropagurus elegans",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Crangon crangon",
+        "class_field": "Malacostraca"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 120.0,
+      "nitrate": 0.2,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 1.0,
+      "temporal_span": 80,
+      "decimalLatitude": 32.398774,
+      "decimalLongitude": -10.469015
+    }
+  },
+  {
+    "prediction_id": "f17940a8-7dbe-4829-9f39-8144606dd94a",
+    "risk": "Faible",
+    "confidence": 0.5947436042405537,
+    "probabilities": {
+      "Faible": 0.5947436042405537,
+      "Modéré": 0.3012588386058703,
+      "Élevé": 0.1039975571535761
+    },
+    "proba_Faible": 0.5947436042405537,
+    "proba_Modere": 0.3012588386058703,
+    "proba_Eleve": 0.1039975571535761,
+    "target_risk_category": "Faible",
+    "richesse_specifique": 2,
+    "scientificName": "Pteropoda",
+    "class_field": "Gastropoda",
+    "year": 1996,
+    "latitude": 29.935895,
+    "longitude": -11.25,
+    "timestamp": "2026-06-26T14:36:05.681952+00:00",
+    "species_list": [
+      {
+        "scientificName": "Pteropoda",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pagurus prideaux",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Japetella diaphana",
+        "class_field": "Cephalopoda"
+      },
+      {
+        "scientificName": "Halielloides Bouchet",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Pleurotoma milneedwardsi",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Delectopecten vitreus",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Nucula striatissima",
+        "class_field": "Bivalvia"
+      },
+      {
+        "scientificName": "Processa canaliculata",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Liocarcinus depurator",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Deltocyathus italicus",
+        "class_field": "Anthozoa"
+      },
+      {
+        "scientificName": "Ethusina talismani",
+        "class_field": "Malacostraca"
+      },
+      {
+        "scientificName": "Columbella nitidulina",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Thesbia folini",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Echinocyamus grandiporus",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Asthenosoma Grube,",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Salenocidaris hastigera",
+        "class_field": "Echinoidea"
+      },
+      {
+        "scientificName": "Papuliscala praelonga",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Xanthodaphne leptalea",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Seamountiella azorica",
+        "class_field": "Gastropoda"
+      },
+      {
+        "scientificName": "Mitrella nitidulina",
+        "class_field": "Gastropoda"
+      }
+    ],
+    "input_features": {
+      "ph": 10.0,
+      "o2": 250.0,
+      "nitrate": 0.15,
+      "temp_anomaly": 2.0,
+      "thermal_oxygen_stress": 0.3,
+      "std_temp": 0.3,
+      "temporal_span": 80,
+      "decimalLatitude": 29.935895,
+      "decimalLongitude": -11.25
+    }
+  }
+]

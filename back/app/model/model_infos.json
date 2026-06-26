@@ -1,0 +1,30 @@
+{
+  "features": [
+    "ph",
+    "o2",
+    "nitrate",
+    "temp_anomaly",
+    "thermal_oxygen_stress",
+    "std_temp",
+    "temporal_span",
+    "decimalLatitude",
+    "decimalLongitude"
+  ],
+  "target": "target_risk_category",
+  "classes": [
+    "Faible",
+    "Modéré",
+    "Élevé"
+  ],
+  "n_estimators": 100,
+  "max_depth": 6,
+  "acc_train": 0.961,
+  "acc_test": 0.9637,
+  "err_train": 0.039,
+  "err_test": 0.0363,
+  "gap": 0.0026,
+  "balanced_acc": 0.9637,
+  "cv_mean": 0.9595,
+  "cv_std": 0.0047,
+  "auc_moyen": 0.9978
+}
